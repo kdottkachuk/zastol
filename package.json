@@ -1,0 +1,6 @@
+{
+  "name":"za-stol",
+  "private":true,
+  "scripts":{"build":"node build.mjs","test":"node check.mjs"},
+  "devDependencies":{"playwright-core":"1.66.0"}
+}
